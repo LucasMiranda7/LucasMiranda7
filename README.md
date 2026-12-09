@@ -3,10 +3,8 @@
 ![](https://capsule-render.vercel.app/api?type=waving&height=150&color=0b53bb&textBg=false&section=header)
 
 <div align="center" width="100%">
-  
 <!--  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=0B53BB&center=true&width=435&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBOl%C3%A1!+Sou+o+Lucas+Miranda;Desenvolvedor+Front-end" alt="Typing SVG"/> -->
-
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQHaBK3kBGCwOQ/profile-displaybackgroundimage-shrink_200_800/B4DaJWzvZ9HcAQ-/0/1796752734073?e=1798675200&v=beta&t=UlwXujdYM0ZJTgFXtztDppkhvLsU7nzOE7Gz6pfD6cY"/>
+ <img width="1939" height="480" alt="banner_github" src="https://github.com/user-attachments/assets/86ebdd40-bb51-451b-9540-a5080221b44a"/>
 </div>
 
  
